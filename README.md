@@ -95,7 +95,7 @@ faults in [Issues](https://github.com/laranail/confetti/issues).
 ## Contributing & security
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). Report
-vulnerabilities privately to `opensource@simtabi.com`.
+vulnerabilities privately to `security@simtabi.com`.
 
 ## Credits
 
